@@ -1,0 +1,16 @@
+.nave{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+h1{
+    padding-left: 150px;
+}
+.container{
+    background-color: rgb(255, 247, 233);
+    border-radius: 25px;
+    padding: 50px;
+}
+body{
+    background-color: rgb(250, 240, 194);
+}
